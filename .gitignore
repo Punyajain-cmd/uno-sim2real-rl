@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+runs/
+checkpoints/
+*.pt
+*.zip
+wandb/
+.pio/
+build/
+.env

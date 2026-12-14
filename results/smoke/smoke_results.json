@@ -1,0 +1,218 @@
+{
+  "banner": "PLACEHOLDER-MODEL RESULTS (not paper results): motor/sonar/geometry params are unmeasured guesses.",
+  "steps": 20000,
+  "episodes_per_arena": 50,
+  "rule_based_nominal": {
+    "open": {
+      "n": 50,
+      "collision_rate": 0.0,
+      "mean_distance_m": 10.131748008437475,
+      "std_distance_m": 0.20631137328464721,
+      "mean_steps": 500.0,
+      "mean_return": 246.6823430725507
+    },
+    "sparse": {
+      "n": 50,
+      "collision_rate": 0.38,
+      "mean_distance_m": 7.3686338398931435,
+      "std_distance_m": 3.083103249449095,
+      "mean_steps": 392.04,
+      "mean_return": 174.6102016923395
+    },
+    "cluttered": {
+      "n": 50,
+      "collision_rate": 0.8,
+      "mean_distance_m": 4.924829610796609,
+      "std_distance_m": 3.0926369242636196,
+      "mean_steps": 269.04,
+      "mean_return": 110.92927355790171
+    },
+    "corridor": {
+      "n": 50,
+      "collision_rate": 0.64,
+      "mean_distance_m": 4.90706363101109,
+      "std_distance_m": 3.040597087512347,
+      "mean_steps": 303.84,
+      "mean_return": 111.24821169705594
+    },
+    "doorways": {
+      "n": 50,
+      "collision_rate": 0.38,
+      "mean_distance_m": 7.479768167750848,
+      "std_distance_m": 2.933574943275704,
+      "mean_steps": 400.36,
+      "mean_return": 177.40335842308806
+    },
+    "ALL": {
+      "n": 250,
+      "collision_rate": 0.44,
+      "mean_distance_m": 6.9624086515778325,
+      "std_distance_m": 3.3411719202629495,
+      "mean_steps": 373.056,
+      "mean_return": 164.1746776885872
+    }
+  },
+  "rule_based_full_dr": {
+    "open": {
+      "n": 50,
+      "collision_rate": 0.04,
+      "mean_distance_m": 9.58439098527284,
+      "std_distance_m": 0.9408258316689488,
+      "mean_steps": 495.3,
+      "mean_return": 233.02261484633726
+    },
+    "sparse": {
+      "n": 50,
+      "collision_rate": 0.52,
+      "mean_distance_m": 6.123585727370053,
+      "std_distance_m": 3.3586048962768844,
+      "mean_steps": 343.12,
+      "mean_return": 143.0391856438621
+    },
+    "cluttered": {
+      "n": 50,
+      "collision_rate": 0.8,
+      "mean_distance_m": 3.934873603850643,
+      "std_distance_m": 2.8720748133526723,
+      "mean_steps": 226.86,
+      "mean_return": 87.1382106982122
+    },
+    "corridor": {
+      "n": 50,
+      "collision_rate": 0.62,
+      "mean_distance_m": 3.527149740165293,
+      "std_distance_m": 2.645143273058398,
+      "mean_steps": 273.58,
+      "mean_return": 77.71050557558102
+    },
+    "doorways": {
+      "n": 50,
+      "collision_rate": 0.4,
+      "mean_distance_m": 6.789190382601959,
+      "std_distance_m": 2.612511877291563,
+      "mean_steps": 396.38,
+      "mean_return": 160.20412509815594
+    },
+    "ALL": {
+      "n": 250,
+      "collision_rate": 0.476,
+      "mean_distance_m": 5.991838087852157,
+      "std_distance_m": 3.4088576108489796,
+      "mean_steps": 347.048,
+      "mean_return": 140.22292837242972
+    }
+  },
+  "train": {
+    "wall_s": 46.665544271469116,
+    "steps_per_s": 428.5817365303466,
+    "n_actor_params": 1410,
+    "episodes": 134,
+    "first_ep_return_mean": -19.116468846153843,
+    "last_ep_return_mean": 10.258191307692307,
+    "first_ep_collision_rate": 0.8461538461538461,
+    "last_ep_collision_rate": 0.9615384615384616,
+    "first_ep_len_mean": 250.84615384615384,
+    "last_ep_len_mean": 83.57692307692308
+  },
+  "ppo_nominal": {
+    "open": {
+      "n": 50,
+      "collision_rate": 0.08,
+      "mean_distance_m": 9.62879934752283,
+      "std_distance_m": 2.5584560870223796,
+      "mean_steps": 464.28,
+      "mean_return": 233.36543954962147
+    },
+    "sparse": {
+      "n": 50,
+      "collision_rate": 0.96,
+      "mean_distance_m": 1.8393078332228256,
+      "std_distance_m": 1.9219250879459717,
+      "mean_steps": 99.18,
+      "mean_return": 35.01742850806989
+    },
+    "cluttered": {
+      "n": 50,
+      "collision_rate": 0.98,
+      "mean_distance_m": 1.6896642280535894,
+      "std_distance_m": 2.1875914895781983,
+      "mean_steps": 97.24,
+      "mean_return": 31.161514744674506
+    },
+    "corridor": {
+      "n": 50,
+      "collision_rate": 1.0,
+      "mean_distance_m": 0.5520787612071054,
+      "std_distance_m": 0.46161575822218676,
+      "mean_steps": 30.98,
+      "mean_return": 3.3336299629230863
+    },
+    "doorways": {
+      "n": 50,
+      "collision_rate": 0.34,
+      "mean_distance_m": 6.386112186170854,
+      "std_distance_m": 3.891914155727041,
+      "mean_steps": 350.26,
+      "mean_return": 151.63026077029627
+    },
+    "ALL": {
+      "n": 250,
+      "collision_rate": 0.672,
+      "mean_distance_m": 4.01919247123544,
+      "std_distance_m": 4.234491932085666,
+      "mean_steps": 208.388,
+      "mean_return": 90.90165470711705
+    }
+  },
+  "ppo_full_dr": {
+    "open": {
+      "n": 50,
+      "collision_rate": 0.16,
+      "mean_distance_m": 8.284125859658753,
+      "std_distance_m": 2.916229777473151,
+      "mean_steps": 435.92,
+      "mean_return": 199.76685969700225
+    },
+    "sparse": {
+      "n": 50,
+      "collision_rate": 0.88,
+      "mean_distance_m": 2.4202273747618777,
+      "std_distance_m": 2.477298909414181,
+      "mean_steps": 141.4,
+      "mean_return": 49.95132547178154
+    },
+    "cluttered": {
+      "n": 50,
+      "collision_rate": 0.9,
+      "mean_distance_m": 2.1636800894945263,
+      "std_distance_m": 2.678534412657818,
+      "mean_steps": 131.44,
+      "mean_return": 43.479071967481495
+    },
+    "corridor": {
+      "n": 50,
+      "collision_rate": 1.0,
+      "mean_distance_m": 0.5540092164925735,
+      "std_distance_m": 0.5052021392133299,
+      "mean_steps": 34.42,
+      "mean_return": 3.3861952016134196
+    },
+    "doorways": {
+      "n": 50,
+      "collision_rate": 0.3,
+      "mean_distance_m": 6.4017818303406635,
+      "std_distance_m": 3.2468294720624233,
+      "mean_steps": 380.36,
+      "mean_return": 152.47622487961047
+    },
+    "ALL": {
+      "n": 250,
+      "collision_rate": 0.648,
+      "mean_distance_m": 3.9647648741496786,
+      "std_distance_m": 3.8593204333454487,
+      "mean_steps": 224.708,
+      "mean_return": 89.81193544349784
+    }
+  },
+  "total_wall_s": 363.16678285598755
+}

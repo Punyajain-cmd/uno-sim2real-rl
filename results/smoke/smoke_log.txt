@@ -1,0 +1,44 @@
+PLACEHOLDER-MODEL RESULTS (not paper results): motor/sonar/geometry params are unmeasured guesses.
+
+== Rule-based baseline, 50 episodes/arena ==
+-- nominal placeholder model (no DR)
+arena         n  collision_rate  mean_dist_m  std_dist_m  mean_steps
+open         50            0.00        10.13        0.21         500
+sparse       50            0.38         7.37        3.08         392
+cluttered    50            0.80         4.92        3.09         269
+corridor     50            0.64         4.91        3.04         304
+doorways     50            0.38         7.48        2.93         400
+ALL         250            0.44         6.96        3.34         373
+-- all DR components on
+arena         n  collision_rate  mean_dist_m  std_dist_m  mean_steps
+open         50            0.04         9.58        0.94         495
+sparse       50            0.52         6.12        3.36         343
+cluttered    50            0.80         3.93        2.87         227
+corridor     50            0.62         3.53        2.65         274
+doorways     50            0.40         6.79        2.61         396
+ALL         250            0.48         5.99        3.41         347
+
+== PPO smoke training: 20000 steps, all DR on, 4 envs ==
+actor weights (8-32-32-2 incl. biases): 1410 params -> ~1410 B as int8
+trained in 47s (429 steps/s); episodes=134
+{'wall_s': 46.666, 'steps_per_s': 428.582, 'n_actor_params': 1410, 'episodes': 134, 'first_ep_return_mean': -19.116, 'last_ep_return_mean': 10.258, 'first_ep_collision_rate': 0.846, 'last_ep_collision_rate': 0.962, 'first_ep_len_mean': 250.846, 'last_ep_len_mean': 83.577}
+
+== PPO (20000 steps) evaluated, 50 episodes/arena ==
+-- nominal placeholder model (no DR)
+arena         n  collision_rate  mean_dist_m  std_dist_m  mean_steps
+open         50            0.08         9.63        2.56         464
+sparse       50            0.96         1.84        1.92          99
+cluttered    50            0.98         1.69        2.19          97
+corridor     50            1.00         0.55        0.46          31
+doorways     50            0.34         6.39        3.89         350
+ALL         250            0.67         4.02        4.23         208
+-- all DR components on
+arena         n  collision_rate  mean_dist_m  std_dist_m  mean_steps
+open         50            0.16         8.28        2.92         436
+sparse       50            0.88         2.42        2.48         141
+cluttered    50            0.90         2.16        2.68         131
+corridor     50            1.00         0.55        0.51          34
+doorways     50            0.30         6.40        3.25         380
+ALL         250            0.65         3.96        3.86         225
+
+total wall time 363s

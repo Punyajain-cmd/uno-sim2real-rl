@@ -11,3 +11,8 @@ wandb/
 .pio/
 build/
 .env
+.pytest_cache/
+artifacts/
+*.pth
+*.ckpt
+*.safetensors
